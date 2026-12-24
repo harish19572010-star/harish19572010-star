@@ -37,9 +37,11 @@
 
 ## 🐍 Contribution Snake
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/harish19572010-star/harish19572010-star/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/harish19572010-star/harish19572010-star/output/github-contribution-grid-snake-dark.svg)"/>
-\</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/harish19572010-star/harish19572010-star/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</p>
+
 
 ## 🏎️ Currently Building
 
