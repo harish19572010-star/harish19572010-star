@@ -21,13 +21,6 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode,arduino&theme=dark" alt="Tech Stack" />
 </p>
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=harish19572010-star&show_icons=true&theme=dark&hide_border=true&title_color=ff3131&icon_color=ff3131" height="170" alt="GitHub Statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harish19572010-star&layout=compact&theme=dark&hide_border=true&title_color=ff3131" height="170" alt="Top Languages" />
-</p>
-
 ## 🔥 Contribution Streak
 
 <p align="center">
