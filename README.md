@@ -42,17 +42,16 @@
   <img src="https://raw.githubusercontent.com/harish19572010-star/harish19572010-star/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </p>
 
-
 ## 🏎️ Currently Building
 
 **F1 Driver Statistics Dashboard**
 
 Exploring motorsport data and creating interactive web experiences.
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FF0000,100:000000&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:FF0000,100:000000\&height=100\&section=footer)"/>
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0000,100:000000&height=100&section=footer" width="100%" />
+</p>
 
-\<p align="center">
-&#x20; \<i>Driven by curiosity. Powered by code. Inspired by speed.\</i> 🏁
-\</p>
+<p align="center">
+  <i>Driven by curiosity. Powered by code. Inspired by speed.</i> 🏁
+</p>
